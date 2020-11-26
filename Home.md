@@ -27,3 +27,6 @@ You will find here all the documentation you need about the development of the L
 
 * Discussions on the processes: https://codimd.dev.myceliandre.fr/s/KwDAmoakq
 * Proposition of key management process: https://drive.lokavaluto.fr/s/az6nzL7H9ZCECxd
+* Libraries to connect to comchain:
+  * JS library: https://github.com/com-chain/JSC3L
+  * Python library: https://github.com/com-chain/PythonClient
