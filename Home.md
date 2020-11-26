@@ -2,8 +2,28 @@
 
 You will find here all the documentation you need about the development of the Lokavaluto mobile application.
 
+## General documentation
+
 * Functional specifications: https://drive.lokavaluto.fr/s/bqw6H9PHjxjfeoz
 
 * Project board: https://lokavaluto.fr/mail/view?access_token=b4f18b00-20c5-4e42-8026-4c059e0f4064&model=project.project&res_id=7
 
+* Nextcloud repository: https://drive.lokavaluto.fr/s/NTJj5po5LsRn4od
+
+## Development tools:
+
+* Development software
+  * Odoo : https://lokavaluto.dev.myceliandre.fr
+  * Cyclos : https://cyclos.dev.myceliandre.fr
+
 * Application layout (last version): https://invis.io/EPZG2GMJW8F#/437896728_Bienvenue
+
+* Test the application on Android: https://play.google.com/store/apps/details?id=com.lokavaluto.lokavaluto
+
+
+## Cyclos specific
+
+
+
+## Biletujo specific
+
