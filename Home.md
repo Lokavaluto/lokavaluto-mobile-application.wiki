@@ -4,11 +4,12 @@ You will find here all the documentation you need about the development of the L
 
 ## General documentation
 
-* Functional specifications: https://drive.lokavaluto.fr/s/bqw6H9PHjxjfeoz
-
 * Project board: https://lokavaluto.fr/mail/view?access_token=b4f18b00-20c5-4e42-8026-4c059e0f4064&model=project.project&res_id=7
 
 * Nextcloud repository: https://drive.lokavaluto.fr/s/NTJj5po5LsRn4od
+  * Functional specifications: https://drive.lokavaluto.fr/s/bqw6H9PHjxjfeoz
+  * Meeting minutes: https://drive.lokavaluto.fr/s/JbRNba28JdP5yBM
+
 
 ## Development tools:
 
@@ -28,3 +29,4 @@ You will find here all the documentation you need about the development of the L
 ## Biletujo specific
 
 * Discussions on the processes: https://codimd.dev.myceliandre.fr/s/KwDAmoakq
+* Proposition of key management process: https://drive.lokavaluto.fr/s/az6nzL7H9ZCECxd
