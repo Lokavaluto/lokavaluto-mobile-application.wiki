@@ -12,16 +12,17 @@ You will find here all the documentation you need about the development of the L
 
 ## Development tools:
 
-* Development Odoo : https://lokavaluto.dev.myceliandre.fr
+* Development Odoo: https://lokavaluto.dev.myceliandre.fr
 * Application layout (last version): https://invis.io/EPZG2GMJW8F#/437896728_Bienvenue
 * Test the application on Android: https://play.google.com/store/apps/details?id=com.lokavaluto.lokavaluto
-* Set-up of application development environment : https://docs.nativescript.org/start/quick-setup
+* Set-up of application development environment: https://docs.nativescript.org/start/quick-setup
 
 
 ## Cyclos specific
 
 * Discussions on the processes: https://codimd.dev.myceliandre.fr/s/Hxyc3gZrq#
-* Dev instance : https://cyclos.dev.myceliandre.fr
+* Dev instance: https://cyclos.dev.myceliandre.fr
+* Cyclos API: https://cyclos.dev.myceliandre.fr/api
 
 ## Biletujo specific
 
