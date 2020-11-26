@@ -23,7 +23,8 @@ You will find here all the documentation you need about the development of the L
 
 ## Cyclos specific
 
-
+* Discussions on the processes: https://codimd.dev.myceliandre.fr/s/Hxyc3gZrq#
 
 ## Biletujo specific
 
+* Discussions on the processes: https://codimd.dev.myceliandre.fr/s/KwDAmoakq
