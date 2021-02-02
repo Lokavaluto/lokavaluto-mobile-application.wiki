@@ -31,4 +31,4 @@ You will find here all the documentation you need about the development of the L
 * Libraries to connect to comchain:
   * JS library: https://github.com/com-chain/JSC3L
   * Python library: https://github.com/com-chain/PythonClient
-* page de test du Webhook : https://com-chain.org/TestingWebhook/pay.php
+* Page de test du Webhook : https://com-chain.org/TestingWebhook/pay.php
