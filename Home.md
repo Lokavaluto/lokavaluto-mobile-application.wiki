@@ -32,3 +32,6 @@ You will find here all the documentation you need about the development of the L
   * JS library: https://github.com/com-chain/JSC3L
   * Python library: https://github.com/com-chain/PythonClient
 * Page de test du Webhook : https://com-chain.org/TestingWebhook/pay.php
+* Comptes de test/dev sur Comchain : 
+  * Répertoire des clefs d'accès : https://drive.lokavaluto.fr/s/xj57x7nZkf9g8wP
+  * Tutoriel d'utilisation de ces comptes : https://drive.lokavaluto.fr/s/2RLitLjFnScB2zq
