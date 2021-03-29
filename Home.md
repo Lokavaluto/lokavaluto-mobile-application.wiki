@@ -12,10 +12,15 @@ You will find here all the documentation you need about the development of the L
 
 ## Development tools:
 
-* Development Odoo: https://lokavaluto.dev.myceliandre.fr
 * Application layout (last version): https://invis.io/PN1055VCW76G#/444051275_LO_HP
 * Test the application on Android: https://play.google.com/store/apps/details?id=com.lokavaluto.lokavaluto
 * Set-up of application development environment: https://docs.nativescript.org/start/quick-setup
+
+## Odoo specific:
+
+* Dev instance: https://laroue.v12.dev.myceliandre.fr
+* API Documentation: https://laroue.v12.dev.myceliandre.fr/api-docs
+* API key creation: https://doc.myceliandre.fr/lokavaluto-openapi-doc#
 
 
 ## Cyclos specific
