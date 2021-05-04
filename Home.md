@@ -18,7 +18,7 @@ You will find here all the documentation you need about the development of the L
 
 ## Odoo specific:
 
-* Dev instance: https://laroue.v12.dev.myceliandre.fr
+* Dev instance: https://odoo12.dev.lokavaluto.fr/
 * API Documentation: https://laroue.v12.dev.myceliandre.fr/api-docs
 * API key creation: https://doc.myceliandre.fr/lokavaluto-openapi-doc#
 
