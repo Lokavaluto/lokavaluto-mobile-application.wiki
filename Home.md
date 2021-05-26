@@ -8,6 +8,7 @@ You will find here all the documentation you need about the development of the L
 * Nextcloud repository: https://drive.lokavaluto.fr/s/NTJj5po5LsRn4od
   * Functional specifications: https://drive.lokavaluto.fr/s/bqw6H9PHjxjfeoz
   * Meeting minutes: https://drive.lokavaluto.fr/s/JbRNba28JdP5yBM
+* Meeting minutes : https://drive.lokavaluto.fr/s/jSM2NZz5aaBHmwT
 
 
 ## Development tools:
