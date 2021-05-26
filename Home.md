@@ -24,20 +24,20 @@ You will find here all the documentation you need about the development of the L
 
 ### Project management
 
-* **Product Owner :** Aurélien Bisotti, Mathieu Sarrasin
-* **Scrum Master :** Stéphan Sainléger
+* **Product Owner :** [Aurélien Bisotti](https://www.linkedin.com/in/aurelienbisotti/), [Mathieu Sarrasin](https://github.com/MatSarr)
+* **Scrum Master :** [Stéphan Sainléger](https://github.com/stephansainleger)
 
 ### Design
 
-* **App designer :** Ivan Mancel
+* **App designer :** [Ivan Mancel](https://www.linkedin.com/in/ivan-mancel-b9357683)
 
 ### Development team
 
-* **Dev mobile app :** Martin Guillon
+* **Dev mobile app :** [Martin Guillon](https://github.com/orgs/Lokavaluto/people/farfromrefug)
 * **Dev web app :** [Alexandre Brayer](https://github.com/AlexandreBrayer), [Gaspard Lonchampt](https://github.com/gaspard-lonchampt)
 * **Dev Odoo :** [Nicolas Jeudy](https://github.com/njeudy), [Stéphan Sainléger](https://github.com/stephansainleger)
-* **Dev Comchain :** Florian Dubath
-* **Dev APIs :** Nicolas Jeudy, Stéphan Sainléger, Valentin Lab, Florian Dubath
+* **Dev Comchain :** [Florian Dubath](https://github.com/orgs/Lokavaluto/people/FlorianDubath)
+* **Dev APIs :** [Nicolas Jeudy](https://github.com/njeudy), [Stéphan Sainléger](https://github.com/stephansainleger), [Valentin Lab](https://github.com/vaab), [Florian Dubath](https://github.com/orgs/Lokavaluto/people/FlorianDubath)
 
 ## Communication tools
 
