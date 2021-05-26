@@ -2,7 +2,23 @@
 
 You will find here all the documentation you need about the development of the Lokavaluto mobile application.
 
-[TOC]
+- [Project organisation](#project-organisation)
+  * [Team](#team)
+    + [Project management](#project-management)
+    + [Design](#design)
+    + [Development team](#development-team)
+  * [Communication tools](#communication-tools)
+  * [General documentation](#general-documentation)
+- [Development resources](#development-resources)
+  * [Mobile App development:](#mobile-app-development-)
+  * [Web App development](#web-app-development)
+  * [Odoo specific:](#odoo-specific-)
+  * [Cyclos specific](#cyclos-specific)
+  * [Biletujo specific](#biletujo-specific)
+
+***
+
+# Project organisation
 
 ## Team
 
@@ -38,6 +54,10 @@ The discussions about the project are gathered in the channel [#projet_monnaie_n
   * [Meeting minutes](https://drive.lokavaluto.fr/s/JbRNba28JdP5yBM)
 * [Meeting minutes](https://drive.lokavaluto.fr/s/jSM2NZz5aaBHmwT)
 
+
+***
+
+# Development resources
 
 ## Mobile App development:
 
