@@ -4,22 +4,49 @@ You will find here all the documentation you need about the development of the L
 
 ## Team
 
-...
+### Project management
+
+* **Product Owner :** Audélien Bisotti, Mathieu Sarrasin
+* **Scrum Master :** Stéphan Sainléger
+
+### Design
+
+* **App designer :** Ivan Mancel
+
+### Development team
+
+* **Dev mobile app :** Martin Guillon
+* **Dev web app :** Alexandre Brayer, Gaspard Lonchampt
+* **Dev Odoo :** Nicolas Jeudy, Stéphan Sainléger
+* **Dev Comchain :** Florian Dubath
+* **Dev APIs :** Nicolas Jeudy, Stéphan Sainléger, Valentin Lab, Florian Dubath
+
+## Communication tools
+
+The main communication tool is Lokavaluto's Rocket Chat : https://chat.lokavaluto.fr.
+
+The discussions about the project are gathered in the channel [#projet_monnaie_numerique](https://chat.lokavaluto.fr/channel/projet_monnaie_numerique)
+
 
 ## General documentation
 
-* Project board: https://lokavaluto.fr/mail/view?access_token=b4f18b00-20c5-4e42-8026-4c059e0f4064&model=project.project&res_id=7
-* Nextcloud repository: https://drive.lokavaluto.fr/s/NTJj5po5LsRn4od
-  * Functional specifications: https://drive.lokavaluto.fr/s/bqw6H9PHjxjfeoz
-  * Meeting minutes: https://drive.lokavaluto.fr/s/JbRNba28JdP5yBM
-* Meeting minutes : https://drive.lokavaluto.fr/s/jSM2NZz5aaBHmwT
+* [Project board](https://lokavaluto.fr/mail/view?access_token=b4f18b00-20c5-4e42-8026-4c059e0f4064&model=project.project&res_id=7)
+* [Nextcloud repository](https://drive.lokavaluto.fr/s/NTJj5po5LsRn4od)
+  * [Functional specifications](https://drive.lokavaluto.fr/s/bqw6H9PHjxjfeoz)
+  * [Meeting minutes](https://drive.lokavaluto.fr/s/JbRNba28JdP5yBM)
+* [Meeting minutes](https://drive.lokavaluto.fr/s/jSM2NZz5aaBHmwT)
 
 
-## Development tools:
+## Mobile App development:
 
-* Application layout (last version): https://invis.io/PN1055VCW76G#/444051275_LO_HP
+* [Application Layout (last version)](https://invis.io/PN1055VCW76G#/444051275_LO_HP) 
 * Test the application on Android: https://play.google.com/store/apps/details?id=com.lokavaluto.lokavaluto
 * Set-up of application development environment: https://docs.nativescript.org/start/quick-setup
+
+## Web App development
+
+* Link to the repository
+* [Application Layout (last version)](https://www.figma.com/proto/cPgeQkODWy74rNjsTONx7v/Loka-Web-App?page-id=301%3A236&node-id=305%3A7&viewport=-482%2C122%2C0.4156624674797058&scaling=scale-down-width) 
 
 ## Odoo specific:
 
@@ -45,12 +72,3 @@ You will find here all the documentation you need about the development of the L
 * Comptes de test/dev sur Comchain : 
   * Répertoire des clefs d'accès : https://drive.lokavaluto.fr/s/xj57x7nZkf9g8wP
   * Tutoriel d'utilisation de ces comptes : https://drive.lokavaluto.fr/s/2RLitLjFnScB2zq
-
-## Communication tools
-
-...
-
-## Web application
-
-* Link to the repository
-* Link to the layout
