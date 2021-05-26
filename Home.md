@@ -23,7 +23,7 @@ You will find here all the documentation you need about the development of the L
 
 ## Communication tools
 
-The main communication tool is Lokavaluto's Rocket Chat : https://chat.lokavaluto.fr.
+The main communication tool is [Lokavaluto's Rocket Chat](https://chat.lokavaluto.fr)
 
 The discussions about the project are gathered in the channel [#projet_monnaie_numerique](https://chat.lokavaluto.fr/channel/projet_monnaie_numerique)
 
@@ -40,8 +40,8 @@ The discussions about the project are gathered in the channel [#projet_monnaie_n
 ## Mobile App development:
 
 * [Application Layout (last version)](https://invis.io/PN1055VCW76G#/444051275_LO_HP) 
-* Test the application on Android: https://play.google.com/store/apps/details?id=com.lokavaluto.lokavaluto
-* Set-up of application development environment: https://docs.nativescript.org/start/quick-setup
+* [Test the application on Android](https://play.google.com/store/apps/details?id=com.lokavaluto.lokavaluto)
+* [Set-up of application development environment](https://docs.nativescript.org/start/quick-setup)
 
 ## Web App development
 
@@ -50,25 +50,25 @@ The discussions about the project are gathered in the channel [#projet_monnaie_n
 
 ## Odoo specific:
 
-* Dev instance: https://odoo12.dev.lokavaluto.fr/
-* API Documentation: https://laroue.v12.dev.myceliandre.fr/api-docs
-* API key creation: https://doc.myceliandre.fr/lokavaluto-openapi-doc#
+* [Dev instance](https://odoo12.dev.lokavaluto.fr/)
+* [API Documentation](https://laroue.v12.dev.myceliandre.fr/api-docs)
+* [API key creation](https://doc.myceliandre.fr/lokavaluto-openapi-doc#)
 
 
 ## Cyclos specific
 
-* Discussions on the processes: https://codimd.dev.myceliandre.fr/s/Hxyc3gZrq#
-* Dev instance: https://cyclos.dev.myceliandre.fr
-* Cyclos API: https://cyclos.dev.myceliandre.fr/api
+* [Discussions on the processes](https://codimd.dev.myceliandre.fr/s/Hxyc3gZrq#)
+* [Dev instance](https://cyclos.dev.myceliandre.fr)
+* [Cyclos API](https://cyclos.dev.myceliandre.fr/api)
 
 ## Biletujo specific
 
-* Discussions on the processes: https://codimd.dev.myceliandre.fr/s/KwDAmoakq
-* Proposition of key management process: https://drive.lokavaluto.fr/s/az6nzL7H9ZCECxd
+* [Discussions on the processes](https://codimd.dev.myceliandre.fr/s/KwDAmoakq)
+* [Proposition of key management process](https://drive.lokavaluto.fr/s/az6nzL7H9ZCECxd)
 * Libraries to connect to comchain:
-  * JS library: https://github.com/com-chain/JSC3L
-  * Python library: https://github.com/com-chain/PythonClient
-* Page de test du Webhook : https://com-chain.org/TestingWebhook/pay.php
-* Comptes de test/dev sur Comchain : 
-  * Répertoire des clefs d'accès : https://drive.lokavaluto.fr/s/xj57x7nZkf9g8wP
-  * Tutoriel d'utilisation de ces comptes : https://drive.lokavaluto.fr/s/2RLitLjFnScB2zq
+  * [JS library](https://github.com/com-chain/JSC3L)
+  * [Python library](https://github.com/com-chain/PythonClient)
+* [Webhook test page](https://com-chain.org/TestingWebhook/pay.php)
+* Comchain test/dev accounts: 
+  * [Access key repository](https://drive.lokavaluto.fr/s/xj57x7nZkf9g8wP)
+  * [How to use test accounts](https://drive.lokavaluto.fr/s/2RLitLjFnScB2zq)
