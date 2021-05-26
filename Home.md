@@ -24,7 +24,7 @@ You will find here all the documentation you need about the development of the L
 
 ### Project management
 
-* **Product Owner :** Audélien Bisotti, Mathieu Sarrasin
+* **Product Owner :** Aurélien Bisotti, Mathieu Sarrasin
 * **Scrum Master :** Stéphan Sainléger
 
 ### Design
