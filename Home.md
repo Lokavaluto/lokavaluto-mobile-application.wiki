@@ -2,6 +2,10 @@
 
 You will find here all the documentation you need about the development of the Lokavaluto mobile application.
 
+## Team
+
+...
+
 ## General documentation
 
 * Project board: https://lokavaluto.fr/mail/view?access_token=b4f18b00-20c5-4e42-8026-4c059e0f4064&model=project.project&res_id=7
@@ -41,3 +45,7 @@ You will find here all the documentation you need about the development of the L
 * Comptes de test/dev sur Comchain : 
   * Répertoire des clefs d'accès : https://drive.lokavaluto.fr/s/xj57x7nZkf9g8wP
   * Tutoriel d'utilisation de ces comptes : https://drive.lokavaluto.fr/s/2RLitLjFnScB2zq
+
+## Communication tools
+
+...
