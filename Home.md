@@ -73,15 +73,15 @@ The discussions about the project are gathered in the channel [#projet_monnaie_n
 ## Odoo specific:
 
 * [Dev instance](https://odoo12.dev.lokavaluto.fr/)
-* [API Documentation](https://laroue.v12.dev.myceliandre.fr/api-docs)
+* [API Documentation](https://odoo12.dev.lokavaluto.fr/api-docs)
 * [API key creation](https://doc.myceliandre.fr/lokavaluto-openapi-doc#)
 
 
 ## Cyclos specific
 
 * [Discussions on the processes](https://codimd.dev.myceliandre.fr/s/Hxyc3gZrq#)
-* [Dev instance](https://cyclos.dev.myceliandre.fr)
-* [Cyclos API](https://cyclos.dev.myceliandre.fr/api)
+* [Dev instance](https://cyclos.dev.lokavaluto.fr)
+* [Cyclos API](https://cyclos.dev.lokavaluto.fr/api)
 
 ## Biletujo specific
 
