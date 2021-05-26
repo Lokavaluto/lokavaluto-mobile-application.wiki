@@ -34,8 +34,8 @@ You will find here all the documentation you need about the development of the L
 ### Development team
 
 * **Dev mobile app :** Martin Guillon
-* **Dev web app :** Alexandre Brayer, Gaspard Lonchampt
-* **Dev Odoo :** Nicolas Jeudy, Stéphan Sainléger
+* **Dev web app :** [Alexandre Brayer](https://github.com/AlexandreBrayer), [Gaspard Lonchampt](https://github.com/gaspard-lonchampt)
+* **Dev Odoo :** [Nicolas Jeudy](https://github.com/njeudy), [Stéphan Sainléger](https://github.com/stephansainleger)
 * **Dev Comchain :** Florian Dubath
 * **Dev APIs :** Nicolas Jeudy, Stéphan Sainléger, Valentin Lab, Florian Dubath
 
