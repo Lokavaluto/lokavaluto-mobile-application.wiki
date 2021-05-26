@@ -49,3 +49,8 @@ You will find here all the documentation you need about the development of the L
 ## Communication tools
 
 ...
+
+## Web application
+
+* Link to the repository
+* Link to the layout
