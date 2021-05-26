@@ -2,6 +2,8 @@
 
 You will find here all the documentation you need about the development of the Lokavaluto mobile application.
 
+[TOC]
+
 ## Team
 
 ### Project management
