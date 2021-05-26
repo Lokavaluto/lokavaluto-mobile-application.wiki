@@ -67,7 +67,7 @@ The discussions about the project are gathered in the channel [#projet_monnaie_n
 
 ## Web App development
 
-* Link to the repository
+* [Github repository](https://github.com/Lokavaluto/lokavaluto-web-application)
 * [Application Layout (last version)](https://www.figma.com/proto/cPgeQkODWy74rNjsTONx7v/Loka-Web-App?page-id=301%3A236&node-id=305%3A7&viewport=-482%2C122%2C0.4156624674797058&scaling=scale-down-width) 
 
 ## Odoo specific:
