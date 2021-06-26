@@ -1,6 +1,6 @@
 # Welcome to the lokavaluto-mobile-application wiki!
 
-You will find here all the documentation you need about the development of the Lokavaluto mobile application.
+You will find here all the documentation you need about the development of Monujo, the Lokavaluto payment application.
 
 - [Project organisation](#project-organisation)
   * [Team](#team)
@@ -59,16 +59,17 @@ The discussions about the project are gathered in the channel [#projet_monnaie_n
 
 # Development resources
 
-## Mobile App development:
+## Monujo Mobile App development:
 
 * [Application Layout (last version)](https://invis.io/PN1055VCW76G#/444051275_LO_HP) 
 * [Test the application on Android](https://play.google.com/store/apps/details?id=com.lokavaluto.lokavaluto)
 * [Set-up of application development environment](https://docs.nativescript.org/start/quick-setup)
 
-## Web App development
+## Monujo Web App development
 
 * [Github repository](https://github.com/Lokavaluto/lokavaluto-web-application)
 * [Application Layout (last version)](https://www.figma.com/proto/cPgeQkODWy74rNjsTONx7v/Loka-Web-App?page-id=301%3A236&node-id=305%3A7&viewport=-482%2C122%2C0.4156624674797058&scaling=scale-down-width) 
+* [Dev instance](https://monujo.dev.lokavaluto.fr)
 
 ## LokAPI development
 
