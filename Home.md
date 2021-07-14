@@ -62,7 +62,7 @@ The discussions about the project are gathered in the channel [#projet_monnaie_n
 ## Monujo Mobile App development:
 
 * [Application Layout (last version)](https://invis.io/PN1055VCW76G#/444051275_LO_HP) 
-* [Test the application on Android](https://play.google.com/store/apps/details?id=com.lokavaluto.lokavaluto)
+* [Test the application on Android](https://play.google.com/apps/testing/com.lokavaluto.lokavaluto)
 * [Set-up of application development environment](https://docs.nativescript.org/start/quick-setup)
 
 ## Monujo Web App development
