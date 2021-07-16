@@ -1,4 +1,4 @@
-# Welcome to the lokavaluto-mobile-application wiki!
+# Welcome to he Monujo wiki, a Lokavaluto project!
 
 You will find here all the documentation you need about the development of Monujo, the Lokavaluto payment application.
 
