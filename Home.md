@@ -77,7 +77,7 @@ The discussions about the project are gathered in the channel [#projet_monnaie_n
 * [lokapi API](https://lokavaluto.github.io/lokapi/)
 * [Process specifications](https://docs.elabore.coop/s/IYbFfbWB5#)
 
-## Odoo specific:
+## Odoo specific
 
 * [Dev instance](https://odoo12.dev.lokavaluto.fr/)
 * [API Documentation](https://odoo12.dev.lokavaluto.fr/api-docs)
