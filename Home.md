@@ -2,6 +2,7 @@
 
 You will find here all the documentation you need about the development of Monujo, the Lokavaluto payment application.
 
+- [Development priorities](#dev-priorities)
 - [Project organisation](#project-organisation)
   * [Team](#team)
     + [Project management](#project-management)
@@ -15,6 +16,22 @@ You will find here all the documentation you need about the development of Monuj
   * [Odoo specific:](#odoo-specific-)
   * [Cyclos specific](#cyclos-specific)
   * [Biletujo specific](#biletujo-specific)
+
+***
+
+# Development Priorities
+
+1. Créditer son compte (Mobile & Web)
+2. Possibilité de se déconnecter (Mobile & Web)
+3. Réaliser un paiement en trouvant le destinataire en scannant un QR code (Mobile)
+4. Consulter les fiches professionnels depuis la cartographie (Mobile)
+5. Rajouter des contacts en favoris :
+- depuis la fiche profil (Mobile)
+- après la réalisation d'un paiement à ce contact (Mobile & Web)
+6. Afficher l'historique des transactions (Mobile & Web)
+7. Afficher le détail d'une transaction (Mobile & Web)
+8. Effectuer un paiement à un contact depuis sa fiche profile (Mobile)
+9. Désactiver son compte (attention, ce n'est pas une suppression) (Mobile & Web)
 
 ***
 
