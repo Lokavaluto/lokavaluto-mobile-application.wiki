@@ -99,7 +99,7 @@ The discussions about the project are gathered in the channel [#projet_monnaie_n
 * [Dev instance](https://odoo12.dev.lokavaluto.fr/)
 * [API Documentation](https://odoo12.dev.lokavaluto.fr/api-docs)
 * [API key creation](https://doc.myceliandre.fr/lokavaluto-openapi-doc#)
-
+* [Stripe Credit Cards for tests](https://stripe.com/docs/testing)
 
 ## Cyclos specific
 
